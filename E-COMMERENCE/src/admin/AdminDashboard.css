@@ -1,0 +1,21 @@
+.admin-dashboard {
+  min-height: 100vh;
+  padding: 30px;
+  background: #f5f6fa;
+}
+
+.admin-dashboard h1 {
+  color: #222;
+  margin-bottom: 10px;
+}
+
+.admin-dashboard p {
+  color: #666;
+}
+
+.admin-dashboard button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}

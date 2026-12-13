@@ -1,33 +1,24 @@
-HELP.md
-target/
-.mvn/wrapper/maven-wrapper.jar
-!**/src/main/**/target/
-!**/src/test/**/target/
 
-### STS ###
-.apt_generated
+# Java / Spring Boot
+target/
+*.class
+
+# IDE files
+.settings/
+.project
 .classpath
 .factorypath
-.project
-.settings
-.springBeans
-.sts4-cache
+.idea/
 
-### IntelliJ IDEA ###
-.idea
-*.iws
-*.iml
-*.ipr
+# React / Node
+E-COMMERENCE/node_modules/
+E-COMMERENCE/dist/
 
-### NetBeans ###
-/nbproject/private/
-/nbbuild/
-/dist/
-/nbdist/
-/.nb-gradle/
-build/
-!**/src/main/**/build/
-!**/src/test/**/build/
+# Environment variables and secrets
+.env
+.env.*
+application-local.properties
 
-### VS Code ###
-.vscode/
+# Logs
+*.log
+E-COMMERENCE/ECOMMERCEsrc.zip

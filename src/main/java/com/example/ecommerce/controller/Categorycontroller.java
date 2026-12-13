@@ -2,6 +2,7 @@ package com.example.ecommerce.controller;
 
 import java.util.List;
 
+import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
 import com.example.ecommerce.DTO.CategoryDTO;
@@ -28,6 +29,24 @@ public class Categorycontroller {
     @PostMapping
     public CategoryDTO addCategory(@RequestBody CategoryDTO dto) {
         return categoryService.addCategory(dto);
+    }
+    @PostMapping("/categories/{categoryId}/products")
+    public ResponseEntity<ProductDTO> addProduct(
+            @PathVariable Long categoryId,
+            @RequestBody ProductDTO productDTO) {
+
+        return ResponseEntity.ok(
+            productService.updateProduct(categoryId, productDTO)
+        );
+    }
+    @PostMapping("/{categoryId}/products")
+    public ProductDTO addProductToCategory(
+            @PathVariable Long categoryId,
+            @RequestBody ProductDTO dto) {
+
+        dto.setCategoryId(categoryId);
+
+        return productService.addProduct(dto);
     }
 
     // Get All Categories
@@ -79,5 +98,6 @@ public class Categorycontroller {
         return productService.getProductByCategoryAndProduct(
                 categoryId, productId);
     }
+    
     
 }
